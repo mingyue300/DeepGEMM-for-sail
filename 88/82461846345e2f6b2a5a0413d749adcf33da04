@@ -1,0 +1,28 @@
+tests/run_deep_gemm.py
+  s_711b36aff03343::t_94874cc86ee368 85-90
+csrc/apis/attention.hpp
+  s_711b36aff03343::t_94874cc86ee368 297
+tests/test_attention.py
+  s_711b36aff03343::t_94874cc86ee368 483,494-503,520-521,523,560-564
+tests/checkin/checkin_890p.list
+  s_711b36aff03343::t_94874cc86ee368 621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8882461846345e2f6b2a5a0413d749adcf33da04",
+  "prompts": {},
+  "sessions": {
+    "s_711b36aff03343": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e8-e534-7b41-beca-5ee189e5fda2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "铭阅 <wangyingjie.wyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_94874cc86ee368": 182
+  }
+}
