@@ -1,0 +1,40 @@
+deep_gemm/include/deep_gemm/impls/ppu0010_paged_mqa_logits.cuh
+  s_711b36aff03343::t_65272570671a17 18,21-24,83,387,389-390,393,427-428,565,581,598,710-711
+csrc/jit_kernels/heuristics/ppu0010/common_mqa.hpp
+  s_711b36aff03343::t_65272570671a17 306-308,365
+CHANGELOG.md
+  s_711b36aff03343::t_65272570671a17 11-16
+csrc/apis/attention.hpp
+  s_711b36aff03343::t_65272570671a17 21-23,233-234,294-298
+tests/test_attention.py
+  s_711b36aff03343::t_65272570671a17 2-3,286,290,293,299-300,483-575,628-635,1527-1528
+docs/api/indexer.md
+  s_711b36aff03343::t_65272570671a17 118,121-122,616-619,623-634,788
+csrc/jit_kernels/impls/ppu0010/paged_mqa_logits.hpp
+  s_711b36aff03343::t_65272570671a17 306,315,371-372,396,471,473-482,572
+README.md
+  s_711b36aff03343::t_65272570671a17 548-550,562-563
+tests/checkin/checkin_890p.list
+  s_711b36aff03343::t_65272570671a17 621-623
+tests/utils.py
+  s_711b36aff03343::t_65272570671a17 3138-3139,3158-3161,3169,3172,3361-3364,3412,3505,3571-3575,3580-3584,3590-3591,3606,3610-3615,3618
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4b9e048b86edbabdf750fffccbb43e634a8ddbde",
+  "prompts": {},
+  "sessions": {
+    "s_711b36aff03343": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e8-e534-7b41-beca-5ee189e5fda2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "铭阅 <wangyingjie.wyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_65272570671a17": 141
+  }
+}
