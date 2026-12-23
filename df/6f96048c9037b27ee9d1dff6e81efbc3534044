@@ -1,0 +1,22 @@
+deep_gemm/include/deep_gemm/common/profiling_interface.cuh
+  s_711b36aff03343::t_e2336e59982b0b 453
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "df6f96048c9037b27ee9d1dff6e81efbc3534044",
+  "prompts": {},
+  "sessions": {
+    "s_711b36aff03343": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e8-e534-7b41-beca-5ee189e5fda2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "铭阅 <wangyingjie.wyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e2336e59982b0b": 264
+  }
+}
