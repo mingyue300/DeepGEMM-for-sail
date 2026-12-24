@@ -1,0 +1,58 @@
+deep_gemm/include/deep_gemm/common/profiling_interface.cuh
+  s_711b36aff03343::t_e2336e59982b0b 459
+csrc/jit_kernels/impls/ppu0010/paged_mqa_logits.hpp
+  s_711b36aff03343::t_65272570671a17 306,315,371-372,396,471,473-482,572
+README.md
+  s_711b36aff03343::t_65272570671a17 580-581,593-594
+  s_711b36aff03343::t_cd430724490deb 579
+csrc/apis/attention.hpp
+  s_711b36aff03343::t_65272570671a17 21-23,233-234,294-296,298-299
+  s_711b36aff03343::t_94874cc86ee368 297
+tests/checkin/checkin_890p.list
+  s_711b36aff03343::t_65272570671a17 633-635
+  s_711b36aff03343::t_0a5199d7961970 643
+  s_711b36aff03343::t_cd430724490deb 642,650
+  s_711b36aff03343::t_94874cc86ee368 632
+csrc/jit_kernels/heuristics/ppu0010/common_mqa.hpp
+  s_711b36aff03343::t_65272570671a17 312,372
+  s_711b36aff03343::t_cd430724490deb 313-315
+CHANGELOG.md
+  s_711b36aff03343::t_534aee0c278043 15-16
+  s_711b36aff03343::t_cd430724490deb 14
+  s_711b36aff03343::t_65272570671a17 17-19
+deep_gemm/include/deep_gemm/impls/ppu0015_fp4_paged_mqa_logits.cuh
+  s_711b36aff03343::t_cd430724490deb 54-55,103-104
+deep_gemm/include/deep_gemm/impls/ppu0010_paged_mqa_logits.cuh
+  s_711b36aff03343::t_65272570671a17 18,21-24,83,387,389-390,393,427-428,565,581,598,710-711
+tests/test_attention.py
+  s_711b36aff03343::t_920f5344f6bf3c 590
+  s_711b36aff03343::t_65272570671a17 2-3,293,297,300,306-307,491-500,511-526,529,531-550,552,555-557,561-569,575-584,586-587,597-598,651-658,1557-1558
+  s_711b36aff03343::t_cd430724490deb 551,553-554,558,560,585,588-589,659-665
+  s_711b36aff03343::t_0a5199d7961970 591-596
+  s_711b36aff03343::t_534aee0c278043 559
+  s_711b36aff03343::t_94874cc86ee368 490,501-510,527-528,530,570-574
+tests/utils.py
+  s_711b36aff03343::t_cd430724490deb 3411,3462
+  s_711b36aff03343::t_65272570671a17 3187-3188,3207-3210,3218,3221,3410,3412-3414,3555,3621-3625,3630-3634,3640-3641,3656,3660-3665,3668
+tests/run_deep_gemm.py
+  s_711b36aff03343::t_94874cc86ee368 85-90
+docs/api/indexer.md
+  s_711b36aff03343::t_65272570671a17 118,121-122,618-619,623-634,788
+  s_711b36aff03343::t_cd430724490deb 616-617
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b5c5ed323dfb05237a3045475c7cc4f02470a2aa",
+  "prompts": {},
+  "sessions": {
+    "s_711b36aff03343": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e8-e534-7b41-beca-5ee189e5fda2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "铭阅 <wangyingjie.wyj@antgroup.com>"
+    }
+  }
+}
